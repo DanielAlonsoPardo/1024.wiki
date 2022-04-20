@@ -1,28 +1,28 @@
 Website
 ======
-# Game
+## Game
   - [✓] pause
   - current score
   - reset
   - [✓] board
   - end screen
     - send highscore (if logged in)
-# Login
+## Login
   - [✓] register
   - [✓] log in/out
-# Leaderboard
+## Leaderboard
   - show scores
     - auto refresh
 
 API
 ======
-# Leaderboard
+## Leaderboard
   - serve scores
   - submit score (replay)
     - replay verification
     - registered users only
 
-# Users
+## Users
   - [✓] login
   - registration
     - email verification
